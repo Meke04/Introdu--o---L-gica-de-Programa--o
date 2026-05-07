@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+</head>
+<body>
+    <div class="formulario">
+        <h1>Jogo de Adivinhação</h1>
+        <h3>Esse jogo se baseia em vc acertar o numero sorteado aleatoriamente, a cada tentativa ele era te falar se vc acertou, se voce nao tiver acertado ele vai falar se o numero que voce escolheu e menor ou maior do numero sorteado.</h3>
+        <label for="chute">Escolha um numero</label>
+        <input type="number" placeholder="0 a 100" id="chute" min="0" max="100">
+        <button onclick="verificar()">
+            Advinhar
+        </button>
+        <p id="resultado"></p>
+        <p id="tentativas">10 tentativas restantes</p>
+    </div>
+    
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="estetica.css">
+</body>
+</html>
